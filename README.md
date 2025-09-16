@@ -32,15 +32,33 @@ All data is stored in a file so your library stays saved even after you close th
 2. Clone the repository:
 
    ```bash
-   git clone https://github.com/USERNAME/BookShelfApp.git
-   cd BookShelfApp
-3. Compile and run the program:
+   git clone https://github.com/abdulrahman-elhanafy/Book-Shelf-Management-System-C-
+3. Go to folder :
    ```bash
-   git clone https://github.com/USERNAME/BookShelfApp.git
-   cd BookShelfApp
+   cd Book-Shelf-Management-System-C-
+
+4. Compile and run the program:
+   ```bash
+   g++ main.cpp -o bookshelf
+   bookshelf.exe
+
 ---
 
 ## 📂 Project Structure
+
+```sh
+   Book-Shelf-Management-System-C-
+   ├── images
+   │   ├── Demo1.png
+   │   ├── Demo2.png
+   │   ├── Demo3.png
+   │   ├── Demo4.png
+   │   └── Demo5.png
+   ├── CMakeLists.txt
+   └── main.cpp
+   
+   2 directories, 7 files
+```
 
 ## 📸 Demo
 
